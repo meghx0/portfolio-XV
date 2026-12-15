@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-5 sm:flex-row">
         <div className="flex items-center gap-2.5">
           <span className="font-display text-base font-bold text-ink-900 dark:text-cream-100">
-            0xMEGH - Meghadri Mukherjee<span className="text-coral-500">.</span>
+            0xMEGH (part of Studio Hikkin) by Meghadri Mukherjee<span className="text-coral-500">.</span>
           </span>
           <span className="font-mono text-[11px] font-bold text-ink-500 dark:text-cream-400">— Software Developer</span>
         </div>
